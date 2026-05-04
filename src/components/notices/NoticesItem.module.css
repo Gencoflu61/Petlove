@@ -1,0 +1,87 @@
+.noticeItem {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.noticeItem:hover {
+  transform: translateY(-4px);
+}
+
+.noticeImage {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.noticeContent {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.noticeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.noticeTitle {
+  font-size: 1.125rem;
+  color: #333;
+  margin: 0;
+}
+
+.favoriteBtn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.favoriteBtn:hover {
+  transform: scale(1.1);
+}
+
+.favoriteBtn.active {
+  color: #ff6b6b;
+}
+
+.noticeDetails {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.noticeDetails p {
+  margin: 0.25rem 0;
+  color: #666;
+}
+
+.noticeComment {
+  color: #888;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.learnMoreBtn {
+  padding: 0.5rem;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background 0.3s;
+}
+
+.learnMoreBtn:hover {
+  background: #ff5252;
+}

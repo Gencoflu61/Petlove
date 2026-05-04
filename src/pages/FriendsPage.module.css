@@ -1,0 +1,24 @@
+.friendsPage {
+  padding: 2rem 0;
+  min-height: calc(100vh - 200px);
+}
+
+.friendsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.error {
+  text-align: center;
+  padding: 2rem;
+  color: #c33;
+  background: #fee;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .friendsPage {
+    padding: 1rem 0;
+  }
+}

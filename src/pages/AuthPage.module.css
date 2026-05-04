@@ -1,0 +1,27 @@
+
+.authPage {
+  padding: 2rem 0;
+  min-height: calc(100vh - 200px);
+}
+
+.authWrapper {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.authContent {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .authWrapper {
+    flex-direction: column;
+  }
+  
+  .authPage {
+    padding: 1rem;
+  }
+}

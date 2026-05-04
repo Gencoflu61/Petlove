@@ -1,0 +1,67 @@
+.friendCard {
+  display: flex;
+  gap: 1.5rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.friendCard:hover {
+  transform: translateY(-4px);
+}
+
+.friendLogo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.friendContent {
+  flex: 1;
+}
+
+.friendName {
+  font-size: 1.25rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.friendDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.friendDetails p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.link, .addressLink {
+  color: #ff6b6b;
+  text-decoration: none;
+  margin-left: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.link:hover, .addressLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .friendCard {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .friendLogo {
+    margin: 0 auto;
+  }
+}
